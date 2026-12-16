@@ -1,0 +1,60 @@
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ec718pm_H1_PrMgrCfg.json.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ec718pm_H1_PrMgrCfg.json.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ec718pm_H1_format.json.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ec718pm_H1_format.json.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ec718pm_H1_prd_uart.baseini.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ec718pm_H1_prd_uart.baseini.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ec718pm_H1_prd_usb.baseini.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ec718pm_H1_prd_usb.baseini.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ap_bootloader.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ap_bootloader.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ap_at_command.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ap_at_command.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\cp-demo-flash.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\cp-demo-flash.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ap_application.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ap_application.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\ap_updater.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\ap_updater.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\customer_fs.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\customer_fs.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\customer_backup_fs.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\customer_backup_fs.bin
+2026-11-10 09:33:42
+ImageInfo:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\imagedata.json
+ExtractDir:D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp
+SYNC SRC: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkg_extract_tmp\qpy_con.bin
+SYNC TGT: D:\my_code\QuecDuino_Sensor_Kit\firmware\QPY_OCPU_EG800Z_CNLA_FW\pkgimg_gen\ec718pm_h1_images\qpy_con.bin

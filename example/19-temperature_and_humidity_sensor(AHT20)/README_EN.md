@@ -23,6 +23,11 @@ Connect the peripheral to the development board one-to-one according to the tabl
 
 ## 3.Driver Code
 
+| 项目   | 说明                                                         |
+| :----- | :----------------------------------------------------------- |
+| EG800Z | 因引脚定义差异，EG800Z 上 PIN16/PIN17 对应 **I2C1**，例程中的 `I2C0` 需改为 `I2C1` |
+| EC800M | 可直接复用案例，使用**I2C0**                                 |
+
 ```python
 from machine import I2C
 from utime import sleep_ms
